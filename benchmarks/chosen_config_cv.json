@@ -1,0 +1,8 @@
+{
+ "window": 8.0,
+ "damping": 0.6,
+ "pool": 0.65,
+ "spread": 1.15,
+ "spread_mode": "knn",
+ "neighbours": 250
+}

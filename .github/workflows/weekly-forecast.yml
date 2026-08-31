@@ -1,0 +1,31 @@
+name: weekly forecast
+
+# The FluSight deadline is 11pm Eastern on Wednesday. This runs a few hours
+# earlier, builds the submission, validates it against the hub's format rules,
+# and attaches it to the run. Opening the pull request to the CDC's repository
+# stays a human step on purpose.
+on:
+  schedule:
+    - cron: "0 18 * * 3"     # 18:00 UTC Wednesday
+  workflow_dispatch:
+    inputs:
+      reference_date:
+        description: "Saturday reference date (blank = this week)"
+        required: false
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy pandas pyarrow
+      - name: build and validate this week's submission
+        run: |
+          python scripts/forecast_week.py ${{ github.event.inputs.reference_date }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: flusight-submission
+          path: submissions/**/*.csv

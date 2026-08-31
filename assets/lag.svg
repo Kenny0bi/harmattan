@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="906" viewBox="0 0 1320 906" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+<rect width="1320" height="906" fill="#141B2E"/>
+<text x="38.0" y="40.0" font-size="11" fill="#9AA0B4" text-anchor="start" letter-spacing="2.2">HARMATTAN  /  WHERE THE MODEL IS WRONG, AND WHICH WAY</text>
+<text x="38.0" y="74.0" font-size="27" fill="#E8E2D4" text-anchor="start" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif">Always a step behind the curve</text>
+<text x="38.0" y="100.0" font-size="13" fill="#9AA0B4" text-anchor="start">The same model under-forecasts while flu is climbing and over-forecasts while it recedes, and both get worse the further ahead it looks.</text>
+<text x="636.0" y="202.0" font-size="11" fill="#E9556E" text-anchor="end" letter-spacing="1.6">FORECAST TOO HIGH</text>
+<text x="684.0" y="202.0" font-size="11" fill="#9B8CE0" text-anchor="start" letter-spacing="1.6">FORECAST TOO LOW</text>
+<text x="660.0" y="224.0" font-size="10.5" fill="#9AA0B4" text-anchor="middle">penalty paid, mean WIS points per forecast</text>
+<line x1="660.0" y1="236.0" x2="660.0" y2="718.0" stroke="#9AA0B4" stroke-width="1.2" stroke-linecap="butt" opacity="0.60"/>
+<text x="96.0" y="238.0" font-size="12.5" fill="#E8E2D4" text-anchor="start" letter-spacing="1.2">weeks when admissions were RISING</text>
+<text x="96.0" y="255.0" font-size="10.5" fill="#9AA0B4" text-anchor="start">2,191 forecasts</text>
+<text x="280.0" y="283.0" font-size="11" fill="#9AA0B4" text-anchor="end">0 weeks ahead</text>
+<rect x="655.7" y="266.0" width="4.3" height="22.0" fill="#E9556E" rx="1.5" opacity="0.85"/>
+<rect x="660.0" y="266.0" width="151.1" height="22.0" fill="#9B8CE0" rx="1.5" opacity="0.85"/>
+<text x="649.7" y="282.0" font-size="10.5" fill="#E9556E" text-anchor="end">1</text>
+<text x="803.1" y="282.0" font-size="10.5" fill="#141B2E" text-anchor="end">38</text>
+<text x="280.0" y="329.0" font-size="11" fill="#9AA0B4" text-anchor="end">1 week ahead</text>
+<rect x="654.6" y="312.0" width="5.4" height="22.0" fill="#E9556E" rx="1.5" opacity="0.85"/>
+<rect x="660.0" y="312.0" width="310.6" height="22.0" fill="#9B8CE0" rx="1.5" opacity="0.85"/>
+<text x="648.6" y="328.0" font-size="10.5" fill="#E9556E" text-anchor="end">1</text>
+<text x="962.6" y="328.0" font-size="10.5" fill="#141B2E" text-anchor="end">79</text>
+<text x="280.0" y="375.0" font-size="11" fill="#9AA0B4" text-anchor="end">2 weeks ahead</text>
+<rect x="644.2" y="358.0" width="15.8" height="22.0" fill="#E9556E" rx="1.5" opacity="0.85"/>
+<rect x="660.0" y="358.0" width="441.5" height="22.0" fill="#9B8CE0" rx="1.5" opacity="0.85"/>
+<text x="638.2" y="374.0" font-size="10.5" fill="#E9556E" text-anchor="end">4</text>
+<text x="1093.5" y="374.0" font-size="10.5" fill="#141B2E" text-anchor="end">112</text>
+<text x="280.0" y="421.0" font-size="11" fill="#9AA0B4" text-anchor="end">3 weeks ahead</text>
+<rect x="635.5" y="404.0" width="24.5" height="22.0" fill="#E9556E" rx="1.5" opacity="0.85"/>
+<rect x="660.0" y="404.0" width="510.0" height="22.0" fill="#9B8CE0" rx="1.5" opacity="0.85"/>
+<text x="629.5" y="420.0" font-size="10.5" fill="#E9556E" text-anchor="end">6</text>
+<text x="1162.0" y="420.0" font-size="10.5" fill="#141B2E" text-anchor="end">130</text>
+<text x="96.0" y="496.0" font-size="12.5" fill="#E8E2D4" text-anchor="start" letter-spacing="1.2">weeks when admissions were FALLING</text>
+<text x="96.0" y="513.0" font-size="10.5" fill="#9AA0B4" text-anchor="start">3,425 forecasts</text>
+<text x="280.0" y="541.0" font-size="11" fill="#9AA0B4" text-anchor="end">0 weeks ahead</text>
+<rect x="543.3" y="524.0" width="116.7" height="22.0" fill="#E9556E" rx="1.5" opacity="0.85"/>
+<rect x="660.0" y="524.0" width="13.3" height="22.0" fill="#9B8CE0" rx="1.5" opacity="0.85"/>
+<text x="551.3" y="540.0" font-size="10.5" fill="#141B2E" text-anchor="start">30</text>
+<text x="679.3" y="540.0" font-size="10.5" fill="#9B8CE0" text-anchor="start">3</text>
+<text x="280.0" y="587.0" font-size="11" fill="#9AA0B4" text-anchor="end">1 week ahead</text>
+<rect x="496.6" y="570.0" width="163.4" height="22.0" fill="#E9556E" rx="1.5" opacity="0.85"/>
+<rect x="660.0" y="570.0" width="25.4" height="22.0" fill="#9B8CE0" rx="1.5" opacity="0.85"/>
+<text x="504.6" y="586.0" font-size="10.5" fill="#141B2E" text-anchor="start">42</text>
+<text x="691.4" y="586.0" font-size="10.5" fill="#9B8CE0" text-anchor="start">6</text>
+<text x="280.0" y="633.0" font-size="11" fill="#9AA0B4" text-anchor="end">2 weeks ahead</text>
+<rect x="507.6" y="616.0" width="152.4" height="22.0" fill="#E9556E" rx="1.5" opacity="0.85"/>
+<rect x="660.0" y="616.0" width="52.3" height="22.0" fill="#9B8CE0" rx="1.5" opacity="0.85"/>
+<text x="515.6" y="632.0" font-size="10.5" fill="#141B2E" text-anchor="start">39</text>
+<text x="704.3" y="632.0" font-size="10.5" fill="#141B2E" text-anchor="end">13</text>
+<text x="280.0" y="679.0" font-size="11" fill="#9AA0B4" text-anchor="end">3 weeks ahead</text>
+<rect x="543.4" y="662.0" width="116.6" height="22.0" fill="#E9556E" rx="1.5" opacity="0.85"/>
+<rect x="660.0" y="662.0" width="94.8" height="22.0" fill="#9B8CE0" rx="1.5" opacity="0.85"/>
+<text x="551.4" y="678.0" font-size="10.5" fill="#141B2E" text-anchor="start">30</text>
+<text x="746.8" y="678.0" font-size="10.5" fill="#141B2E" text-anchor="end">24</text>
+<rect x="82.0" y="732.0" width="1200.0" height="116.0" fill="#1C2540" rx="4" opacity="0.62"/>
+<text x="104.0" y="754.0" font-size="10.5" fill="#9AA0B4" text-anchor="start" letter-spacing="1.6">WHY THIS HAPPENS</text>
+<text x="104.0" y="776.0" font-size="11.5" fill="#9AA0B4" text-anchor="start">The forecast is the last observed level carried forward along a damped trend. Damping is what stops the model</text>
+<text x="104.0" y="795.0" font-size="11.5" fill="#9AA0B4" text-anchor="start">chasing a rise straight through the peak, and it is also what makes it late: too low on the way up, too slow to</text>
+<text x="104.0" y="814.0" font-size="11.5" fill="#9AA0B4" text-anchor="start">come down afterwards. Two of the training seasons show the same signature, so this is the mechanism, not the season.</text>
+<text x="104.0" y="833.0" font-size="11.5" fill="#9AA0B4" text-anchor="start">It compounds with horizon because the damped trend is applied once per week ahead.</text>
+<text x="96.0" y="888.0" font-size="10" fill="#9AA0B4" text-anchor="start">5,616 forecasts, 2025-26 holdout; phase from whether the target week rose or fell against the week before</text>
+</svg>

@@ -1,0 +1,22 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  scoring:
+    # The scoring rules and the submission format are pure functions, so they
+    # run anywhere. The pipeline tests need the 2 GB hub clone (data/get_data.sh)
+    # and are run locally.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy pandas
+      - name: scoring contracts
+        run: python tests/test_scoring.py
+      - name: submission contracts
+        run: python tests/test_submit.py

@@ -1,0 +1,35 @@
+{
+ "pairwise": {
+  "rank": 41,
+  "of": 59,
+  "value": 0.8170304322455333,
+  "rank_complete": 33,
+  "of_complete": 46
+ },
+ "simple": {
+  "rank": 47,
+  "of": 59,
+  "value": 0.9986846499407234,
+  "rank_complete": 38,
+  "of_complete": 46
+ },
+ "summary": {
+  "harmattan": {
+   "n": 5616,
+   "wis": 97.75872047605561,
+   "mae": 144.5852329252982,
+   "cov50": 45.815527065527064,
+   "cov95": 91.38176638176638
+  },
+  "baseline_wis": 97.8874767744333,
+  "ensemble_wis": 66.24323230211817,
+  "models_in_field": 59,
+  "tasks": 5616,
+  "config": {
+   "window": 8,
+   "damping": 0.75,
+   "pool": 1.0,
+   "spread": 1.15
+  }
+ }
+}
